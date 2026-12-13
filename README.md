@@ -2,7 +2,9 @@
 
 B.Tech CSE student at SRM Institute of Science and Technology, Kattankulathur.
 I build full-stack and AI apps: RAG chatbots, voice agents and real-time web apps.
-🔗 LinkedIn: [linkedin.com/in/prabhkaur18](https://www.linkedin.com/in/prabhkaur18)
+
+## 🔗 LinkedIn
+[linkedin.com/in/prabhkaur18](https://www.linkedin.com/in/prabhkaur18)
 
 ## Main projects
 
